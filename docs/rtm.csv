@@ -1,7 +1,0 @@
-Requirement ID,Requirement Description,Test Case ID
-FR-01,Receive non-negative integer,TC01;TC02;TC03;TC04
-FR-02,Count number of digits,TC01;TC02;TC03;TC04
-FR-03,Calculate power of each digit,TC02;TC03;TC04
-FR-04,Calculate sum of powered digits,TC02;TC03;TC04
-FR-05,Compare sum with original number,TC01;TC02;TC03;TC04
-FR-06,Display Armstrong result,TC01;TC02;TC03;TC04
