@@ -1,0 +1,27 @@
+TC,weight_kg,distance_km,member,expected_baht,technique
+TC01,0.5,30,none,50,EP
+TC02,3,120,VIP,127.5,EP
+TC03,0.1,30,none,50,BVA
+TC04,1.0,50,regular,47.5,BVA
+TC05,1.1,51,regular,142.5,BVA
+TC06,5.0,200,none,150,BVA
+TC07,5.1,201,VIP,255,BVA
+TC08,10.0,500,none,300,BVA
+TC09,10.1,501,regular,522.5,BVA
+TC10,20.0,1,VIP,297.5,BVA
+TC11,0.0,30,none,REJECT,BVA
+TC12,20.1,30,none,REJECT,BVA
+
+
+Test Case ทั้งหมด 10 ข้อ
+TC	    weight_kg	   distance_km	    member	    expected_baht	   technique
+TC01	0.5	              30	         none	        50	             EP
+TC02	3	              120	         VIP	        127.5	         EP
+TC03	0.1	              30	         none	        50	             BVA
+TC04	1.0	              50	         regular	    47.5	         BVA
+TC05	1.1	              51	         regular	    142.5	         BVA
+TC06	5.0	              200	         none	        150	             BVA
+TC07	5.1	              201	         VIP	        255	             BVA
+TC08	10.0	          500	         none	        300	             BVA
+TC09	10.1	          501	         regular	    522.5	         BVA
+TC10	20.0	          1	             VIP	        297.5	         BVA
